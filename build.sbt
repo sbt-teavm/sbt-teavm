@@ -96,9 +96,9 @@ pomExtra := (
   </scm>
 )
 
-homepage := Some(url("https://github.com/sbt-teavm/sbt-teavm"))
+homepage := Some(uri("https://github.com/sbt-teavm/sbt-teavm"))
 
-licenses := Seq("MIT License" -> url("https://opensource.org/license/mit/"))
+licenses := Seq("MIT License" -> uri("https://opensource.org/license/mit/"))
 
 releaseTagName := tagName.value
 
